@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "AI论文写作助手 — 测试数据集",
+    "version": "1.0",
+    "created": "2026-07-12",
+    "description": "覆盖文献素材、研究想法、参考文献、风格文本的模拟数据，用于验证全功能链路"
+  },
+
+  "literature_samples": [
+    {
+      "ref_type": "J",
+      "title": "深度学习在自然语言处理中的应用综述",
+      "authors": "张三, 李四, 王五",
+      "journal": "计算机学报",
+      "year": "2024",
+      "volume": "47",
+      "issue": "3",
+      "pages": "500-520",
+      "snippet": "近年来，基于Transformer架构的预训练语言模型在自然语言处理领域取得了突破性进展。BERT、GPT等模型通过大规模无监督预训练，在多种下游任务上显著超越传统方法。然而，这些模型在中文语境下的表现仍存在语义理解不准确、长文本建模能力不足等问题。本文从模型架构、训练策略和评估方法三个维度系统梳理了深度学习在NLP中的应用进展，并指出了未来研究方向。",
+      "expected_gb7714": "张三, 李四, 王五. 深度学习在自然语言处理中的应用综述[J]. 计算机学报, 2024, 47(3): 500-520."
+    },
+    {
+      "ref_type": "J",
+      "title": "Large Language Models are Zero-Shot Reasoners",
+      "authors": "Kojima T, Gu S, Reid M, Matsuo Y, Iwasawa Y",
+      "journal": "Advances in Neural Information Processing Systems",
+      "year": "2022",
+      "volume": "35",
+      "pages": "22199-22213",
+      "snippet": "We demonstrate that large language models are decent zero-shot reasoners simply by adding 'Let's think step by step' before each answer. Experimental results on diverse reasoning benchmarks show that Zero-shot-CoT significantly outperforms the standard zero-shot approach across arithmetic, symbolic, and commonsense reasoning tasks.",
+      "expected_gb7714": "Kojima T, Gu S, Reid M, et al. Large Language Models are Zero-Shot Reasoners[J]. Advances in Neural Information Processing Systems, 2022, 35: 22199-22213."
+    },
+    {
+      "ref_type": "M",
+      "title": "统计学习方法",
+      "authors": "李航",
+      "publisher": "清华大学出版社",
+      "year": "2019",
+      "snippet": "统计学习是关于计算机基于数据构建概率统计模型并运用模型对数据进行预测与分析的一门学科。统计学习方法包括监督学习、非监督学习、半监督学习和强化学习。本书全面系统地介绍了统计学习的主要方法，包括感知机、k近邻法、朴素贝叶斯法、决策树、逻辑斯谛回归与最大熵模型、支持向量机、提升方法、EM算法、隐马尔可夫模型和条件随机场等。",
+      "expected_gb7714": "李航. 统计学习方法[M]. 清华大学出版社, 2019."
+    },
+    {
+      "ref_type": "D",
+      "title": "基于知识图谱的智能问答系统研究",
+      "authors": "赵六",
+      "publisher": "浙江大学",
+      "year": "2023",
+      "snippet": "本文提出了一种基于知识图谱的智能问答系统框架，通过实体链接、关系抽取和图神经网络推理，实现了对复杂问题的多跳推理回答。实验结果表明，该方法在WebQuestionsSP和ComplexWebQuestions数据集上均取得了最优性能。",
+      "expected_gb7714": "赵六. 基于知识图谱的智能问答系统研究[D]. 浙江大学, 2023."
+    },
+    {
+      "ref_type": "EB",
+      "title": "GPT-4 Technical Report",
+      "authors": "OpenAI",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2303.08774",
+      "snippet": "We report the development of GPT-4, a large-scale, multimodal model which can accept image and text inputs and produce text outputs. While less capable than humans in many real-world scenarios, GPT-4 exhibits human-level performance on various professional and academic benchmarks.",
+      "expected_gb7714": "OpenAI. GPT-4 Technical Report[EB/OL]. (2024). https://arxiv.org/abs/2303.08774."
+    }
+  ],
+
+  "idea_samples": [
+    {
+      "content": "现有研究主要关注深度学习模型的性能提升，但忽略了模型可解释性对学术写作辅助场景的影响。我认为在论文写作中，AI不仅需要生成文本，还需要解释其推理过程。"
+    },
+    {
+      "content": "大语言模型在中文论文学术表达上的一个核心问题是过度使用'首先...其次...最后'的模板化结构，缺乏学术写作应有的灵活性和多样性。"
+    },
+    {
+      "content": "GB/T 7714 参考文献格式的自动生成看似简单，但实际涉及中英文混排、作者数量规则、出版地省略等多种边界情况。"
+    }
+  ],
+
+  "reference_parse_samples": [
+    {
+      "raw": "张三, 李四. 深度学习综述[J]. 软件学报, 2023, 34(2): 100-120.",
+      "expected_type": "J"
+    },
+    {
+      "raw": "王五. 人工智能导论[M]. 北京: 清华大学出版社, 2023.",
+      "expected_type": "M"
+    }
+  ],
+
+  "style_text_sample": "本研究基于2015—2023年广东省21个地级市的面板数据，构建双向固定效应模型与XGBoost-SHAP机器学习融合的分析框架。研究发现，土地供给弹性是购房压力的首要驱动因素，其对珠三角高压区域的抑制作用显著强于非珠三角地区。同时，限购政策短期可抑制房价，但存在滞后效应，且边际效益随强度递增而衰减。结果表明，珠三角形成'高压岛'空间结构，并通过产业链传导加剧区域分化。基于此，本文提出'三色灯智能预警系统'，结合土地供应弹性指数与限购强度系数，构建动态耦合模型。值得注意的是，收入增速滞后是非珠三角压力的核心成因。本研究为高密度经济区住房政策提供了'数据驱动-阈值响应-动态迭代'的科学框架。",
+
+  "expected_style_traits": {
+    "voice": "third",
+    "tone": "quantitative",
+    "avg_sentence_upper": 50,
+    "key_terms": ["效应", "动态", "驱动"],
+    "no_first_person": true
+  }
+}

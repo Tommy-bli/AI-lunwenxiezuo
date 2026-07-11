@@ -1,0 +1,115 @@
+{
+  "timestamp": "2026-07-12 02:51:55",
+  "python_version": "3.11.7",
+  "project_root": "D:\\大三下见习\\AI论文写作助手",
+  "summary": {
+    "passed": 17,
+    "failed": 0,
+    "total": 17,
+    "elapsed_s": 2.81
+  },
+  "results": [
+    {
+      "id": "T01",
+      "name": "数据库初始化 (5张表)",
+      "status": "PASS",
+      "elapsed": 0.07910728454589844
+    },
+    {
+      "id": "T02",
+      "name": "Paper CRUD (创建/读取/更新/列表/删除)",
+      "status": "PASS",
+      "elapsed": 0.031071901321411133
+    },
+    {
+      "id": "T03",
+      "name": "Literature CRUD + GB/T 7714 格式化 (5条验证)",
+      "status": "PASS",
+      "elapsed": 0.08539104461669922
+    },
+    {
+      "id": "T04",
+      "name": "Idea + Outline CRUD (含更新/清空)",
+      "status": "PASS",
+      "elapsed": 0.1099092960357666
+    },
+    {
+      "id": "T05",
+      "name": "Style Profile CRUD (创建/关联/删除)",
+      "status": "PASS",
+      "elapsed": 0.04829812049865723
+    },
+    {
+      "id": "T06",
+      "name": "GB/T 7714 — 4种类型 + 边界(无期号/>3作者/批量)",
+      "status": "PASS",
+      "elapsed": 0.0
+    },
+    {
+      "id": "T07",
+      "name": "GB/T 7714 — 测试数据5条精确匹配",
+      "status": "PASS",
+      "elapsed": 0.0
+    },
+    {
+      "id": "T08",
+      "name": "风格分析器 — 特征提取 + 指令生成",
+      "status": "PASS",
+      "elapsed": 0.00653076171875
+    },
+    {
+      "id": "T09",
+      "name": "风格分析器 — 边界(空文本/英文/第一人称)",
+      "status": "PASS",
+      "elapsed": 0.0
+    },
+    {
+      "id": "T10",
+      "name": "Prompt — 7种学科风格 + 未知回退",
+      "status": "PASS",
+      "elapsed": 0.0010056495666503906
+    },
+    {
+      "id": "T11",
+      "name": "Prompt — 个人风格注入 (polish/framework/draft/空值)",
+      "status": "PASS",
+      "elapsed": 0.0
+    },
+    {
+      "id": "T12",
+      "name": "所有9个模块可导入 + 可reload",
+      "status": "PASS",
+      "elapsed": 2.3904099464416504
+    },
+    {
+      "id": "T13",
+      "name": "API Key 守卫 — 无Key不崩溃",
+      "status": "PASS",
+      "elapsed": 0.0
+    },
+    {
+      "id": "T14",
+      "name": "润色历史 — 3轮JSON追踪",
+      "status": "PASS",
+      "elapsed": 0.0546877384185791
+    },
+    {
+      "id": "T15",
+      "name": "Schema 迁移 — 所有列和表正确",
+      "status": "PASS",
+      "elapsed": 0.00201416015625
+    },
+    {
+      "id": "T16",
+      "name": "Session State 模块可导入",
+      "status": "PASS",
+      "elapsed": 0.0010285377502441406
+    },
+    {
+      "id": "T17",
+      "name": "DeepSeek API 冒烟测试",
+      "status": "PASS",
+      "elapsed": 0.0010318756103515625
+    }
+  ]
+}
